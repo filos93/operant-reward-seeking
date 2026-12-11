@@ -165,13 +165,13 @@ Italia M., Salvadè M., La Greca F., Zianni E., Gardoni F., Scheggia D.. (2026).
 
 ### Corresponding Author / Principal Investigator
 **Maria Italia**  
-Department of Pharmacological and Biomolecular Sciences (DiSFeB) "Rodolfo Paoletti" 
+Department of Pharmacological and Biomolecular Sciences (DiSFeB) "Rodolfo Paoletti", 
 University of Milan  
 *For scientific inquiries only.*
 
 ### Repository Maintainer
 **Filippo La Greca**  
-Department of Pharmacological and Biomolecular Sciences (DiSFeB) "Rodolfo Paoletti"
+Department of Pharmacological and Biomolecular Sciences (DiSFeB) "Rodolfo Paoletti",
 University of Milan  
 *For questions regarding the code, MED-PC scripts, or converter tools, please open a GitHub Issue.*
 
