@@ -86,10 +86,10 @@ operant-reward-seeking/
 │
 ├── MPC-CODE/
 │   ├── FIBER/
-│   ├── REWARD-SEEKING_FR1_LEFT.mpc
-│   ├── REWARD-SEEKING_FR1_LEFT.mpc
-│   ├── REWARD-SEEKING_FR4_LEFT.mpc
-│   ├── REWARD-SEEKING_FR1_RIGHT.mpc
+│   ├── REWARD-SEEKING_FR1_LEFT.MPC
+│   ├── REWARD-SEEKING_FR1_LEFT.MPC
+│   ├── REWARD-SEEKING_FR4_LEFT.MPC
+│   ├── REWARD-SEEKING_FR1_RIGHT.MPC
 │   └── ...
 │
 ├── MED-PC_to_EXCEL_TOOL/
@@ -136,7 +136,7 @@ The code and the images included in `MED-PC_to_EXCEL_TOOL/` show how to automate
 
 ## Translational & Research Applications
 
-This standardized operant framework might also be suitable for neuroscientists investigating circuit-level mechanisms of motivation, reward processing, and executive function.
+This adaptable operant paradigm might also be suitable for neuroscientists investigating circuit-level mechanisms of motivation, reward processing, and executive function.
 
 ### Disease Models & Constructs
 - **Frontotemporal Dementia (FTD) & Neurodegenerative Disorders:** Assessing apathy, reward devaluation, and loss of motivational drive.
@@ -154,26 +154,26 @@ This standardized operant framework might also be suitable for neuroscientists i
 If you use this repository, MED-PC procedures, or data extraction scripts, please cite both the software repository and the associated publication.
 
 ### Software Repository Citation
-La Greca, F., Italia, M. (2026). operant-reward-seeking: An Adaptable Operant Paradigm for Assessing Motivation and Reward-Seeking Behavior in Mice (Version 1.0.0). GitHub: [https://github.com/filos93/operant-reward-seeking]
+Italia, M. & La Greca, F. (2026). An Adaptable Operant Paradigm for Assessing Motivation and Reward-Seeking Behavior in Mice (Version 1.0.0). GitHub: [https://github.com/filos93/operant-reward-seeking]
 
 ### Associated Publication
-Italia M., Salvadè M., La Greca F., Zianni E., Gardoni F., Scheggia D.. (2026). [An adaptable Operant Paradigm for Assessing Motivation and Reward-Seeking Behavior in Mice]. *[Journal]*, [Volume]([Issue]), [Pages]. https://doi.org/[DOI]
+Italia M., Salvadè M., La Greca F., Zianni E., Gardoni F., Scheggia D.. (2026). An adaptable Operant Paradigm for Assessing Motivation and Reward-Seeking Behavior in Mice. *Journal of Visualized Experiments (JoVE)*
 
 ---
 
 ## Contact & Support
 
-### Repository Maintainer
-**Filippo La Greca**  
-Department of Pharmacological and Biomolecular Sciences (DiSFeB)  
-University of Milan  
-*For questions regarding the code, MED-PC scripts, or converter tools, please open a GitHub Issue.*
-
 ### Corresponding Author / Principal Investigator
 **Maria Italia**  
-Department of Pharmacological and Biomolecular Sciences (DiSFeB)  
+Department of Pharmacological and Biomolecular Sciences (DiSFeB) "Rodolfo Paoletti" 
 University of Milan  
 *For scientific inquiries only.*
+
+### Repository Maintainer
+**Filippo La Greca**  
+Department of Pharmacological and Biomolecular Sciences (DiSFeB) "Rodolfo Paoletti"
+University of Milan  
+*For questions regarding the code, MED-PC scripts, or converter tools, please open a GitHub Issue.*
 
 ---
 
@@ -182,9 +182,3 @@ University of Milan
 This repository is released under the MIT License.
 
 See the LICENSE file for details.
-
----
-
-## Acknowledgements
-
-TBD.
