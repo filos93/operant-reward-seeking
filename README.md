@@ -68,7 +68,6 @@ The paradigm records granular array data across session-level totals, time-stamp
 ### Exploratory & Magazine Behavior
 
 - **Total Head Entries:** `F(0)` — Total infrared beam breaks inside the food magazine.
-- **Food-Magazine Entries:** Timestamped via `D(J+7)` (fiber photometry only).
 
 ---
 
