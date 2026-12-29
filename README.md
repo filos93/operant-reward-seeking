@@ -94,12 +94,11 @@ operant-reward-seeking/
 ├── MED-PC_to_EXCEL_TOOL/
 │   ├── Session_transfer_code.MRP
 │   ├── Trial-by-trial_transfer_code.MTP
-│   └── Supplementary fig. 1.png
+│   └── Supplemental Fig. 1.png
 │
 ├── RESULTS/
 │   ├── MED-PC_Output-file.txt
-│   ├── 2024-07-24_13h10m_Subject A38-1 scr.txt
-│   └── Supplementary fig. 2.png
+│   └── Supplemental Fig. 2.png
 
 ```
 
